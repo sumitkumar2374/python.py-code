@@ -1,11 +1,3 @@
-# Here are the commit list for contribution graph 
-
-- 1st/2nd commit
-- 3rd commit list for the attaching some important file
-- 4th commit list for the check
-- 5th commit list for the preview
-- 6th commit list changes show on file 
-
 # 🐍 Python Projects
 A comprehensive collection of **Python programs** and projects showcasing practical ```solutions```, coding best practices, and ``` real-world``` applications.
 
